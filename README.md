@@ -7,6 +7,14 @@ so your project stays understandable (by you and by the LLM) at release 2, 5, an
 
 ## Install
 
+**One command (works with Claude Code, Cursor, Codex & more):**
+
+```bash
+npx skills add neelkanani/spaghetti-skills
+```
+
+**Or as a Claude Code plugin:**
+
 ```
 /plugin marketplace add neelkanani/spaghetti-skills
 /plugin install spaghetti-skills@spaghetti-skills
@@ -35,13 +43,6 @@ Vibe-coded projects ship v1 fast, then deadlock: without structure the model can
 find the relevant code anymore, burns tokens re-reading everything, and "drifts."
 Structure is what keeps a codebase inside what an LLM can reason about.
 This skill builds that structure in from the first prompt.
-
-## Manual install (without the plugin system)
-
-```bash
-git clone https://github.com/neelkanani/spaghetti-skills ~/.claude/skills/spaghetti-skills-repo
-ln -s ~/.claude/skills/spaghetti-skills-repo/skills/code-guardrails ~/.claude/skills/code-guardrails
-```
 
 ---
 
