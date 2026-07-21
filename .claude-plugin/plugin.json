@@ -1,0 +1,6 @@
+{
+  "name": "spaghetti-skills",
+  "description": "Anti-spaghetti guardrails for vibe coding — clean structure, separation of concerns, SOLID without over-engineering, and never hardcoding secrets.",
+  "version": "1.0.0",
+  "license": "MIT"
+}
